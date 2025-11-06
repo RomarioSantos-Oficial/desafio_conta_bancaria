@@ -234,7 +234,6 @@ def filtrar_cliente(cpf, clientes):
     return clientes_filtrados[0] if clientes_filtrados else None
 
 def recuperar_conta_cliente(cliente):
-    # CORRIGIDO: Tipos e lógica
     if not cliente.contas:
         print("\n@@@ Cliente não possui conta! @@@")
         return None
